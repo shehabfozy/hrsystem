@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679266247122",
+    "project_id": "hrsystem1-5825e",
+    "storage_bucket": "hrsystem1-5825e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679266247122:android:b5ad7ab6dbbf5ffe59a80b",
+        "android_client_info": {
+          "package_name": "com.examble.hrsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6fGOX_CnWA2RYIKLjX3VkiT6P6xNL6Gw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
